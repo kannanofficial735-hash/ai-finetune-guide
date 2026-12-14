@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="900" height="180" fill="#0d1117"/>
+<g font-family="Arial" font-size="15" fill="#ffffff" text-anchor="middle">
+<rect x="20" y="60" width="150" height="60" rx="12" fill="#1f6feb"/><text x="95" y="95">Dummy Dataset</text>
+<rect x="220" y="60" width="150" height="60" rx="12" fill="#8957e5"/><text x="295" y="95">Qwen3-8B Model</text>
+<rect x="420" y="60" width="150" height="60" rx="12" fill="#d29922"/><text x="495" y="95">Unsloth + LoRA</text>
+<rect x="620" y="60" width="110" height="60" rx="12" fill="#238636"/><text x="675" y="95">Adapter</text>
+<rect x="770" y="60" width="110" height="60" rx="12" fill="#da3633"/><text x="825" y="95">Chat UI</text>
+<g stroke="#ffffff" stroke-width="3"><path d="M170 90 H215"/><path d="M370 90 H415"/><path d="M570 90 H615"/><path d="M730 90 H765"/></g>
+<text x="450" y="35" font-size="20" font-weight="bold">AI Fine-Tuning Flow</text>
+</g></svg>
